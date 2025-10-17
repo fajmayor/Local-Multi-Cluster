@@ -1,4 +1,4 @@
-# Create Multi-Cluster Environment
+# Create Local Multi-Cluster Environment
 
 Provision and manage local Minikube clusters using Terraform and Terragrunt.
 
